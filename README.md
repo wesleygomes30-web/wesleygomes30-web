@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**wesleygomes30-web/wesleygomes30-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Olá, meu nome é {Wesley}!
 
-Here are some ideas to get you started:
+### ⚙️ GitHub Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+  <tr>
+	<td>
+  	<img
+    	align="left"
+    	src="https://github-readme-stats.vercel.app/api?username=iuricode&theme=dark&hide_border=false&include_all_commits=true"
+    	alt="Github Stats"
+  	/>
+	</td>
+	<td>
+  	<img
+    	align="left"
+    	src="https://github-readme-stats.vercel.app/api/top-langs/?username=wesleycode&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
+    	alt="Github Stats"
+  	/>
+	</td>
+	</tr>
+</table>
+
+
+---
+
+<div align="center">
+  <h3><b>📍 Profile Visitor Count</b></h3>
+</div>
+
+<p align="center">
+  <img
+	src="https://profile-counter.glitch.me/iuricode/count.svg"
+	alt="Número de visitantes no perfil"
+  />
+</p>
