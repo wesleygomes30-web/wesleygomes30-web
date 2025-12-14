@@ -1,8 +1,7 @@
 
 ## Olá, meu nome é {Wesley}!
 
-### ⚙️ GitHub Analytics
-
+<img align='center' src=https://myoctocat.com/build-your-octocat/width="215">
 <table>
   <tr>
 	<td>
